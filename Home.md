@@ -1,4 +1,4 @@
-Welcome to the Group-B1 wiki!
+Welcome to the Group-B1 wiki! 😃 
 
 You can learn about how we deploy our app to Heroku in the "Deployment" tab on the right.
 
