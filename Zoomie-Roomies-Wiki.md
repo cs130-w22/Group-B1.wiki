@@ -17,8 +17,10 @@ Once you finish signing up, you will directed to the login page (https://use-zoo
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 28 PM" src="https://user-images.githubusercontent.com/39173193/156442371-58b03662-aa88-4eb7-b9be-0cc0a808fc0a.png">
 
-Once you login, you will be directed to the roommate search page (https://use-zoomie-roomies.herokuapp.com/search). Here, you will see three tabs: "Recommended," "List," and "All Roommates." The "Recommended" tab will show profiles that have been recommended to you by our backend recommendation system. The "List" tab will show profiles that you have added to save for later. The "All Roommates" tab will show all the roommate profiles in the entire app, along with a form that you can use to filter down the search. You can search based on first name, last name, email, and area. 
+Once you login, you will be directed to the roommate search page (https://use-zoomie-roomies.herokuapp.com/search). Here, you will see three tabs: "Recommended," "List," and "All Roommates." 
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 59 PM" src="https://user-images.githubusercontent.com/39173193/156442451-d1baf805-1779-4e55-8e00-1415c6388801.png">
+
+The "Recommended" tab will show profiles that have been recommended to you by our backend recommendation system. The "List" tab will show profiles that you have added to save for later. The "All Roommates" tab will show all the roommate profiles in the entire app, along with a form that you can use to filter down the search. You can search based on first name, last name, email, and area. 
 
 Inside the search page, you can also click "Edit Profile" which will open a modal. From there, you can edit your first name, last name, email, area, bio, additional info, personality tags, and hobby tags. For the personality and hobby tags, only certain values are accepted, and you will see those values as suggestions when you begin to type in values. Once you click "Save," you will be able to see your profile changes reflected after you refresh the search page. 
