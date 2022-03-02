@@ -7,7 +7,9 @@ For running the apps locally, please refer to the README's inside the `backend` 
 
 # Usage Guide
 
-From the home page (https://use-zoomie-roomies.herokuapp.com/), you are given the option to either login and signup.
+From the home page (https://use-zoomie-roomies.herokuapp.com/), you are given the option to either login or signup.
+
+<img width="1792" alt="Screen Shot 2022-03-02 at 12 20 19 PM" src="https://user-images.githubusercontent.com/39173193/156443079-a846c8e7-3271-4cc5-8331-b4c67a40685e.png">
 
 At the signup page (https://use-zoomie-roomies.herokuapp.com/signup), you will be prompted for your username, password, first name, last name, email, and area. When you sign up, the fields for your bio and additional info will be pre-populated for you with placeholder values. You can edit this later.
 
@@ -21,7 +23,7 @@ Once you login, you will be directed to the roommate search page (https://use-zo
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 59 PM" src="https://user-images.githubusercontent.com/39173193/156442451-d1baf805-1779-4e55-8e00-1415c6388801.png">
 
-The "Recommended" tab will show profiles that have been recommended to you by our backend recommendation system. 
+The "Recommended" tab will show profiles that have been recommended to you by our backend recommendation system. You can click the "Add" button to add roommates to your list.
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 16 58 PM" src="https://user-images.githubusercontent.com/39173193/156442616-e56735f8-d982-4f2a-964d-26064693d474.png">
 
