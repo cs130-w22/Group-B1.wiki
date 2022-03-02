@@ -23,7 +23,7 @@ Once you login, you will be directed to the roommate search page (https://use-zo
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 59 PM" src="https://user-images.githubusercontent.com/39173193/156442451-d1baf805-1779-4e55-8e00-1415c6388801.png">
 
-The "Recommendations" tab will show profiles that have been recommended to you by our backend recommendation system. You can click the "Add" button to add roommates to your list.
+The "Recommendations" tab will show profiles that have been recommended to you by our backend recommendation system. You can click the "Add" button to add roommates to your list. You can see the name, area, email, bio, personalities, hobbies, and additional info for each profile.
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 16 58 PM" src="https://user-images.githubusercontent.com/39173193/156442616-e56735f8-d982-4f2a-964d-26064693d474.png">
 
