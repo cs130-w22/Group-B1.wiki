@@ -19,11 +19,11 @@ Once you finish signing up, you will directed to the login page (https://use-zoo
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 28 PM" src="https://user-images.githubusercontent.com/39173193/156442371-58b03662-aa88-4eb7-b9be-0cc0a808fc0a.png">
 
-Once you login, you will be directed to the roommate search page (https://use-zoomie-roomies.herokuapp.com/search). Here, you will see three tabs: "Recommended," "List," and "All Roommates." 
+Once you login, you will be directed to the roommate search page (https://use-zoomie-roomies.herokuapp.com/search). Here, you will see three tabs: "Recommendations," "List," and "All Roommates." 
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 15 59 PM" src="https://user-images.githubusercontent.com/39173193/156442451-d1baf805-1779-4e55-8e00-1415c6388801.png">
 
-The "Recommended" tab will show profiles that have been recommended to you by our backend recommendation system. You can click the "Add" button to add roommates to your list.
+The "Recommendations" tab will show profiles that have been recommended to you by our backend recommendation system. You can click the "Add" button to add roommates to your list.
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 16 58 PM" src="https://user-images.githubusercontent.com/39173193/156442616-e56735f8-d982-4f2a-964d-26064693d474.png">
 
