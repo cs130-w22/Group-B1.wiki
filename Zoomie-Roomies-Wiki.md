@@ -27,7 +27,8 @@ The "Recommended" tab will show profiles that have been recommended to you by ou
 
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 16 58 PM" src="https://user-images.githubusercontent.com/39173193/156442616-e56735f8-d982-4f2a-964d-26064693d474.png">
 
-The "List" tab will show profiles that you have added to save for later. 
+The "List" tab will show profiles that you have added to save for later. You can use the "Delete" button to remove roommates from your list.
+
 <img width="1792" alt="Screen Shot 2022-03-02 at 12 17 33 PM" src="https://user-images.githubusercontent.com/39173193/156442713-760a8b02-1f5b-4b65-94d4-b275317f0da3.png">
 
 The "All Roommates" tab will show all the roommate profiles in the entire app, along with a form that you can use to filter down the search. You can search based on first name, last name, email, and area. 
